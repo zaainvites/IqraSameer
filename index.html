@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f8dce7">
+  <title>Iqra &amp; Sameer — Wedding Invitation</title>
+  <meta name="description" content="Celebrate the wedding of Iqra and Sameer in Jodhpur, Rajasthan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Self-contained portrait sizing override: works by replacing index.html only. */
+    .nikah-feature{grid-template-columns:minmax(0, min(340px, 40%)) minmax(0,1fr);gap:clamp(22px,4vw,48px);max-width:1040px;margin:36px auto;padding:clamp(30px,5vw,58px) clamp(16px,3vw,36px);}
+    .nikah-art-frame{width:min(100%,330px);max-width:330px;padding:8px;margin:0 auto;border:1px solid #c69a62;border-radius:170px 170px 20px 20px;background:linear-gradient(145deg,#fffdfb,#f7e7dc);box-shadow:0 0 0 4px #fff8fb,0 0 0 5px #d9b77f,0 16px 34px #7c294825;}
+    .nikah-art-frame img{display:block;width:100%;height:auto;max-height:560px;object-fit:contain;border-radius:162px 162px 13px 13px;}
+    @media(max-width:720px){.nikah-feature{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;width:100%;padding:34px 14px 40px;margin:20px auto;}.nikah-art-frame{width:min(68vw,250px);max-width:250px;padding:6px;border-radius:130px 130px 16px 16px;}.nikah-art-frame img{width:100%;height:auto;max-height:none;object-fit:contain;border-radius:124px 124px 10px 10px;}.nikah-words{width:100%;max-width:440px;margin:0 auto;padding:0 6px;}.nikah-words h2{font-size:clamp(32px,8vw,40px);line-height:1.08;}}
+    @media(max-width:380px){.nikah-art-frame{width:min(65vw,225px);}}
+  </style>
+</head>
+<body>
+  <button class="music-toggle" id="musicToggle" aria-label="Play wedding music">♪</button>
+  <audio id="weddingMusic" src="wedding-music.mp3" loop preload="auto"></audio>
+
+  <header class="intro" id="intro">
+    <video class="intro-video" id="introVideo" autoplay muted playsinline preload="auto" src="intro-video.mp4"></video>
+    <div class="intro-shade"></div>
+    <div class="intro-copy" id="introCopy" aria-hidden="true"><p class="intro-kicker">Together with our families</p><h1><span class="name-line">Iqra</span><span class="amp-line">&amp;</span><span class="name-line">Sameer</span></h1><p class="intro-caption">A celebration of love</p></div>
+    <button class="scroll-cue" id="scrollCue" aria-label="Scroll to invitation">SCROLL TO EXPLORE <span>↓</span></button>
+  </header>
+
+  <main>
+    <section class="section invitation reveal">
+      <p class="eyebrow">Wedding Invitation</p><div class="ornament">✦ ❀ ✦</div>
+      <p class="bismillah">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
+      <p class="intro-text">With the blessings of our families,<br>we joyfully invite you to celebrate the wedding of</p>
+      <h2 class="couple-name">Iqra</h2>
+      <p class="parent-line">Daughter of Mohd Imran Belim &amp; Imreen Belim</p>
+      <div class="with">with</div>
+      <h2 class="couple-name">Sameer</h2>
+      <p class="parent-line">Son of Anvar Belim &amp; Vahida Bano</p>
+      <div class="ornament">❀</div>
+      <p class="motto">Two hearts · One journey · Forever</p>
+    </section>
+
+    <section class="section events reveal">
+      <p class="eyebrow">The Celebrations</p><h2 class="section-title">Wedding Events</h2><div class="ornament">✦ ❀ ✦</div>
+      <article class="event-card"><span class="event-number">01</span><h3>Mandola Mehfil</h3><p class="event-date">12 January 2027</p><p class="event-time">1:00 PM onwards</p><p class="event-place">Kesar Baag, Jodhpur</p></article>
+      <article class="event-card"><span class="event-number">02</span><h3>Sangeet Night</h3><p class="event-date">15 January 2027</p><p class="event-time">8:00 PM onwards</p><p class="event-place">Kesar Baag, Jodhpur</p></article>
+      <article class="event-card main-event"><span class="event-number">03 · MAIN DAY</span><h3>Nikah</h3><p class="event-date">16 January 2027</p><p class="event-time">8:00 PM onwards</p><p class="event-place">Kesar Baag, Jodhpur</p><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Kesar+Baag+Jodhpur+Rajasthan" target="_blank" rel="noopener">View Kesar Baag on Google Maps ↗</a></article>
+    </section>
+
+    <section class="nikah-feature reveal">
+      <div class="nikah-art-frame">
+        <img src="nikah-portrait.webp" alt="Illustrated wedding portrait of Iqra and Sameer for their Nikah" loading="lazy">
+      </div>
+      <div class="nikah-words">
+        <p class="eyebrow">A sacred promise, a beautiful beginning</p>
+        <h2>In the name of love, faith &amp; forever</h2>
+        <div class="nikah-divider">✦ ❀ ✦</div>
+        <p>Two hearts, joined by faith.<br>Two souls, beginning a lifetime of togetherness.</p>
+        <p class="nikah-dua">May Allah bless this union with endless barakah, mercy and happiness.</p>
+      </div>
+    </section>
+
+    <section class="section venue reveal">
+      <p class="eyebrow">Join us in Jodhpur</p><h2 class="section-title">Kesar Baag</h2><p class="venue-sub">Jodhpur, Rajasthan</p>
+      <a class="venue-button" href="https://www.google.com/maps/search/?api=1&query=Kesar+Baag+Jodhpur+Rajasthan" target="_blank" rel="noopener">Open Venue Location</a>
+    </section>
+
+    <section class="section countdown-section reveal">
+      <p class="eyebrow">The Main Celebration</p><h2 class="section-title">Until Iqra &amp; Sameer’s Nikah</h2>
+      <div class="countdown" id="countdown"><div><strong id="days">00</strong><span>Days</span></div><div><strong id="hours">00</strong><span>Hours</span></div><div><strong id="minutes">00</strong><span>Minutes</span></div><div><strong id="seconds">00</strong><span>Seconds</span></div></div>
+      <div class="scratch-wrap"><p class="eyebrow">A Little Surprise</p><h2 class="section-title">Scratch to Reveal</h2><p class="scratch-instruction">Gently scratch the heart to reveal our special date.</p>
+        <div class="heart-card" id="scratchCard"><div class="heart-reveal"><span class="reveal-small">Our Nikah</span><strong>16 JANUARY 2027</strong><span class="reveal-small">Iqra &amp; Sameer</span></div><svg class="heart-cover" id="scratchSvg" viewBox="0 0 300 270" aria-label="Scratch to reveal the wedding date"><defs><linearGradient id="heartGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3b8cb"/><stop offset=".5" stop-color="#d77e9f"/><stop offset="1" stop-color="#b9577b"/></linearGradient><pattern id="heartPattern" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#fff" opacity=".35"/><path d="M9 13c-3-3-5-5-3-7 2-2 4 0 4 1 1-1 3-3 5-1 2 2 0 4-6 7Z" fill="#fff" opacity=".22"/></pattern></defs><path class="heart-shape" d="M150 246 C128 226 24 151 24 82 C24 19 105 7 150 66 C195 7 276 19 276 82 C276 151 172 226 150 246Z" fill="url(#heartGrad)"/><path d="M150 246 C128 226 24 151 24 82 C24 19 105 7 150 66 C195 7 276 19 276 82 C276 151 172 226 150 246Z" fill="url(#heartPattern)"/><text x="150" y="112" text-anchor="middle" fill="#fffafc" font-family="Cormorant Garamond" font-size="18" letter-spacing="3">SAVE THE DATE</text><text x="150" y="145" text-anchor="middle" fill="#fffafc" font-family="Montserrat" font-size="15" letter-spacing="2">16 JANUARY 2027</text><text x="150" y="174" text-anchor="middle" fill="#fffafc" font-family="Montserrat" font-size="9" letter-spacing="2">SCRATCH HERE</text></svg><canvas id="scratchCanvas" width="600" height="540"></canvas></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="ornament">✦ ❀ ✦</div><p class="footer-names">Iqra <span>&amp;</span> Sameer</p><p>With love, joy and duas</p></footer>
+  <script>
+    // Reveal the opening names 3 seconds after the intro video actually starts playing.
+    // This keeps the gate-opening moment visible without waiting for the full video to end.
+    (() => {
+      const video = document.getElementById('introVideo');
+      const intro = document.getElementById('intro');
+      const copy = document.getElementById('introCopy');
+      if (!video || !intro || !copy) return;
+      let revealTimer;
+      const revealNames = () => {
+        intro.classList.add('finished');
+        copy.setAttribute('aria-hidden', 'false');
+      };
+      const startRevealTimer = () => {
+        if (revealTimer) return;
+        revealTimer = window.setTimeout(revealNames, 3000);
+      };
+      video.addEventListener('playing', startRevealTimer, { once: true });
+      // Prevent the older end-of-video handler from delaying the reveal to the full video length.
+      video.addEventListener('ended', event => event.stopImmediatePropagation(), true);
+      video.addEventListener('error', revealNames, { once: true });
+      if (!video.paused && video.readyState >= 2) startRevealTimer();
+    })();
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
